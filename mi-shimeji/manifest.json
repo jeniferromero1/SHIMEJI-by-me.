@@ -1,0 +1,14 @@
+{
+  "manifest_version": 3,
+  "name": "Mi Shimeji Gatito",
+  "version": "1.0",
+  "description": "Mascota gatito privada para el navegador",
+  "content_scripts": [
+    {
+      "matches": ["<all_urls>"],
+      "js": ["content.js"],
+      "css": ["style.css"]
+    }
+  ]
+}
+

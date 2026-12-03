@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <style>
+    body {
+      margin: 0;
+      overflow: hidden;
+      background: transparent;
+      user-select: none;
+    }
+    #shimeji {
+      position: absolute;
+      width: 90px;
+      height: 90px;
+      cursor: grab;
+    }
+    #shimeji:active {
+      cursor: grabbing;
+    }
+    #menu {
+      position: absolute;
+      display: none;
+      background: #222;
+      color: #fff;
+      border-radius: 8px;
+      padding: 6px;
+      font-family: sans-serif;
+      font-size: 13px;
+      box-shadow: 0 4px 10px rgba(0,0,0,0.4);
+      z-index: 10;
+    }
+    #menu div {
+      padding: 6px 12px;
+      cursor: pointer;
+    }
+    #menu div:hover {
+      background: #444;
+    }
+  </style>
+</head>
+<body>
+  <div id="shimeji">
+    <svg viewBox="0 0 100 100" width="90" height="90">
+      <polygon points="20,40 28,12 45,32" fill="#ffffff" stroke="#222" stroke-width="4" stroke-linejoin="round"/>
+      <polygon points="80,40 72,12 55,32" fill="#ffffff" stroke="#222" stroke-width="4" stroke-linejoin="round"/>
+      <rect x="18" y="28" width="64" height="54" rx="26" fill="#ffffff" stroke="#222" stroke-width="4"/>
+      <circle cx="38" cy="52" r="5" fill="#222"/>
+      <circle cx="62" cy="52" r="5" fill="#222"/>
+      <ellipse cx="29" cy="60" rx="5" ry="3" fill="#ff9eb5"/>
+      <ellipse cx="71" cy="60" rx="5" ry="3" fill="#ff9eb5"/>
+      <path d="M 45 60 Q 50 65 55 60" fill="none" stroke="#222" stroke-width="3" stroke-linecap="round"/>
+      <ellipse id="foot1" cx="36" cy="84" rx="8" ry="6" fill="#ffffff" stroke="#222" stroke-width="4"/>
+      <ellipse id="foot2" cx="64" cy="84" rx="8" ry="6" fill="#ffffff" stroke="#222" stroke-width="4"/>
+    </svg>
+  </div>
+
+  <div id="menu">
+    <div id="btn-jump">Saltar</div>
+    <div id="btn-close">Cerrar Shimeji</div>
+  </div>
+
+  <script src="renderer.js"></script>
+</body>
+</html>
+

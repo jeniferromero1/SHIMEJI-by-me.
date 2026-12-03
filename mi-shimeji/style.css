@@ -1,0 +1,36 @@
+
+#mi-shimeji-web {
+  position: fixed;
+  width: 80px;
+  height: 80px;
+  z-index: 2147483647;
+  cursor: grab;
+  user-select: none;
+}
+
+#mi-shimeji-web:active {
+  cursor: grabbing;
+}
+
+#mi-shimeji-menu {
+  position: fixed;
+  display: none;
+  background: #222;
+  color: #fff;
+  border-radius: 8px;
+  padding: 6px;
+  font-family: sans-serif;
+  font-size: 13px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.4);
+  z-index: 2147483647;
+}
+
+#mi-shimeji-menu div {
+  padding: 6px 12px;
+  cursor: pointer;
+}
+
+#mi-shimeji-menu div:hover {
+  background: #444;
+}
+
